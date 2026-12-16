@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Cairo', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        sans-serif;
+
+    /* ─── Master Theme: Burgundy & Cream ─── */
+    --color-brand-900: #3D0012;
+    --color-brand-800: #52001A;
+    --color-brand-700: #66001F;
+    --color-brand-600: #7F0A2B;
+    --color-brand-500: #9A1B3D;
+    --color-brand-100: #F5D9E0;
+    --color-brand-50:  #FBEFF2;
+
+    /* Legacy names mapped to the brand tokens */
+    --color-plum: #66001F;
+    --color-plum-light: #7F0A2B;
+    --color-plum-lighter: #9A1B3D;
+    --color-plum-hover: #52001A;
+    --color-plum-bg: #3D0012;
+
+    --color-milk: #FEFCEF;
+    --color-milk-dark: #F8F3E2;
+    --color-milk-darker: #E9E0CE;
+
+    --color-text: #2B1B21;
+    --color-text-muted: #6E5A60;
+    --color-text-light: #7D6B71;
+
+    --color-border: #E9E0CE;
+    --color-border-dark: #D8CBB4;
+
+    --color-success: #1B7F5B;
+    --color-success-bg: #E3F5EC;
+    --color-danger: #C0392B;
+    --color-danger-bg: #FDECEA;
+    --color-warning: #B26A00;
+    --color-warning-bg: #FDF1D8;
+    --color-info: #2F5D8A;
+    --color-info-bg: #E7F0F8;
+
+    --radius: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 18px;
+    --shadow: 0 2px 16px rgba(61, 0, 18, 0.08);
+    --shadow-lg: 0 4px 24px rgba(61, 0, 18, 0.12);
+}

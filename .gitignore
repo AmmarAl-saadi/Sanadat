@@ -1,0 +1,50 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build & runtime output
+/public/build
+/public/hot
+/public/fonts-manifest.dev.json
+/public/storage
+/public/uploads/
+/storage/*.key
+/storage/logs/*.log
+/storage/pail
+/bootstrap/cache/*.php
+
+# Database files and SQL dumps
+/database/*.sqlite
+/database/*.sqlite3
+*.sql
+
+# OS / editor / IDE
+.DS_Store
+Thumbs.db
+.phpactor.json
+/.codex/
+/.cursor/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+/.phpunit.cache/
+.phpunit.result.cache
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+
+# Local-only tools, archives, and hosting helpers
+*.log
+*.zip
+*.exe
+.well-known/
+cgi-bin/
+START.bat
+STOP.bat
