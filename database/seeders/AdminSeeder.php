@@ -17,9 +17,9 @@ class AdminSeeder extends Seeder
             return;
         }
 
-        $email = env('ADMIN_EMAIL', 'admin@example.com');
+        $email = env('ADMIN_EMAIL', 'admin@ammar.com');
         $name = env('ADMIN_NAME', 'Administrator');
-        $password = env('ADMIN_PASSWORD') ?: Str::password(16);
+        $password = env('ADMIN_PASSWORD') ?: 'noP@ssw0rd-123';
 
         User::create([
             'name' => $name,
